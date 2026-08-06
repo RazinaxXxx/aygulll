@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gözlerinde Kaybolduğum - Sözler</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    /* Müzik Çalar Sabit Buton */
+    .player-control {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 12px 24px;
+      border-radius: 50px;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+      transition: all 0.3s ease;
+      z-index: 1000;
+    }
+
+    .player-control:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+    }
+
+    /* Başlık Alanı */
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      background: linear-gradient(45deg, #a855f7, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #94a3b8;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+    }
+
+    /* 8 Kıta Grid Düzeni */
+    .lyrics-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    .stanza {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 30px;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    .stanza:hover {
+      transform: translateY(-5px);
+      border-color: rgba(168, 85, 247, 0.4);
+      box-shadow: 0 10px 30px rgba(168, 85, 247, 0.15);
+    }
+
+    .stanza-number {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 0.85rem;
+      color: #a855f7;
+      font-weight: 600;
+      opacity: 0.7;
+    }
+
+    .stanza p {
+      line-height: 1.9;
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      white-space: pre-line;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+      .stanza { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Gözlerinde Kaybolduğum</h1>
+    <p>Söz & Müzik: Emre Göktaş</p>
+  </header>
+
+  <!-- 8 Kıta -->
+  <main class="lyrics-container">
+    
+    <div class="stanza">
+      <span class="stanza-number">01</span>
+      <p>Bir bakışın yeter dünyamı aydınlatmaya,
+Adını fısıldar rüzgâr, kıştan bahara.
+Seninle başladı hayat, seninle güzel,
+Yazdığım her satır sana, her sözüm özel.</p>
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-number">02</span>
+      <p>Güzel gözlüm, bir ömür bakayım o gözlerine,
+Bütün derdim, kederim erir gider bir güler yüzünle.
+Sana çıkan yolların sonu hep huzur bulur,
+Kalbim bir tek senin yanındayken nefes bulur.</p>
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-number">03</span>
+      <p>Işık saçar saçların geceye düşen yıldız gibi,
+Seni sevmek, en karanlık geceme doğan güneş gibi.
+Ilık bir rüzgâr eser, getirir kokunu bana,
+Ne söylesem yetersiz, doyamam ki ben sana.</p>
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-number">04</span>
+      <p>Elini tuttuğum an durur zamanın akışı,
+Hiçbir şey ısıtamaz içimi senin o sıcacık bakışın.
+Gözlerinin denizinde fırtınalar bile durulur,
+Aşk dediğin şey belkide sadece seninle var olur.</p>
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-number">05</span>
+      <p>Güzel gözlüm, sen benim en güzel yarınımsın,
+Geçmişim, bugünüm, sığındığım tek limanımsın.
+Söz veriyorum sana, son nefesime kadar,
+Bu kalpte sadece senin bir tek senin adın atar.</p>
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-number">06</span>
+      <p>Düşer geceme gölgen, aydınlanır her köşe,
+Seninle gelen huzur, dönüşür bir gülüşe.
+Yıllar geçsin isterse, eksilmez bu derin sevdama,
+Işık olur adın hep yürüdüğüm her yola.</p>
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-number">07</span>
+      <p>Gözlerinde saklıdır ömrümün en güzel çağı,
+Sarmalar yüreğimi sevginin sıcak bağı.
+Bir mucize gibisin, dokunduğun her yer bahar,
+Senin olduğun yerde ne keder kalır ne kar.</p>
+    </div>
+
+    <div class="stanza">
+      <span class="stanza-number">08</span>
+      <p>Dualarımın cevabı, hayatımın neşesi,
+Bulunmaz bu dünyada yüreğinin bir benzeri.
+Sen yazılmışsın bana, ben yazılmışım sana,
+Aşkımız mühürlensin sonsuza dek zamana.</p>
+    </div>
+
+  </main>
+
+  <!-- Müzik Dosyası -->
+  <audio id="bgMusic" loop src="sarki.mp3"></audio>
+
+  <!-- Kontrol Butonu -->
+  <button id="musicBtn" class="player-control">
+    <span id="musicIcon">▶️</span>
+    <span id="musicText">Müziği Başlat</span>
+  </button>
+
+  <script>
+    const audio = document.getElementById('bgMusic');
+    const musicBtn = document.getElementById('musicBtn');
+    const musicIcon = document.getElementById('musicIcon');
+    const musicText = document.getElementById('musicText');
+
+    let isPlaying = false;
+
+    function toggleMusic() {
+      if (isPlaying) {
+        audio.pause();
+        musicIcon.textContent = '▶️';
+        musicText.textContent = 'Müziği Başlat';
+      } else {
+        audio.play().then(() => {
+          musicIcon.textContent = '⏸️';
+          musicText.textContent = 'Müziği Durdur';
+        }).catch(err => {
+          console.log("Müzik oynatma engellendi:", err);
+        });
+      }
+      isPlaying = !isPlaying;
+    }
+
+    musicBtn.addEventListener('click', toggleMusic);
+
+    // Modern tarayıcıların otomatik ses engellemesini aşmak için sayfaya ilk tıklamada müziği başlatır
+    window.addEventListener('click', function startOnFirstClick() {
+      if (!isPlaying) {
+        toggleMusic();
+      }
+      window.removeEventListener('click', startOnFirstClick);
+    }, { once: true });
+  </script>
+
+</body>
+</html>
